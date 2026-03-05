@@ -117,6 +117,16 @@ body.dark-mode .main-sidebar .nav-link:hover {
         <p>User Accounts</p>
       </a>
     </li>
+
+    <li class="nav-item">
+  <a href="<?= base_url('teacher') ?>" class="nav-link <?= is_active(1, 'teacher') ?>">
+    <i class="nav-icon fas fa-chalkboard-teacher"></i>
+    <p>Teacher</p>
+  </a>
+</li>
+
+
+
   </ul>
 </nav>
 </div>
